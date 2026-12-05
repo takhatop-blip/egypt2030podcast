@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://takhatop-blip.github.io/egypt2030podcast/sitemap.xml
