@@ -42,10 +42,21 @@ img{max-width:100%;height:auto}
   background:linear-gradient(180deg, rgba(201,162,39,.05), transparent 70%);
 }
 .jacket .seal{
-  width:34px;height:34px;border-radius:50%;
-  background:var(--seal);
-  margin:0 auto 16px;
-  box-shadow:0 0 0 3px rgba(179,32,42,.18), 0 6px 18px rgba(179,32,42,.35);
+  width:56px;height:56px;
+  margin:0 auto 18px;
+  border-radius:48% 52% 51% 49% / 50% 49% 51% 50%;
+  background:radial-gradient(circle at 34% 28%, #C62B33, #8E1620 72%);
+  display:flex;align-items:center;justify-content:center;
+  transform:rotate(-7deg);
+  box-shadow:0 4px 16px rgba(179,32,42,.38), inset 0 0 0 2px rgba(243,235,221,.34), inset 0 0 14px rgba(0,0,0,.4);
+}
+.jacket .seal::after{
+  content:"ح";
+  font-family:'Amiri',serif;
+  font-size:27px;
+  line-height:1;
+  color:rgba(243,235,221,.94);
+  transform:translateY(-2px);
 }
 .jacket h1{
   font-family:'Amiri',serif;
@@ -196,11 +207,17 @@ img{max-width:100%;height:auto}
 <h2 class="story-title">الحلقة الأولى: اللي شافوه في الحارة يوم الخميس</h2>
 <div class="story-meta">١٢ ديسمبر ٢٠٢٦ · حكاية خيالية</div>
 <div class="story-body">
-<div class="video-embed" style="display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;color:#8E7320;font-family:Almarai,sans-serif;font-size:14px;letter-spacing:2px">غلاف الحلقة</div>
+<img class="story-cover" src="haqiqa/cover.jpg" alt="حقيقة مخفية — الحلقة الأولى" style="max-width:520px"/>
 <p>في آخر شارع من شارع النبي دانيال، عند المنارة اللي نورها مش بيوصل للأرض، كان في بيت محدش بيسأل عنه. الحكاية بدأت يوم الخميس، لما واحد دخل الحارة وهو مش عارف إنه داخل حكاية أصلًا.</p>
 <p>قالوا إنه كان شايل شنطة صغيرة، وإن الساعة كانت ١١:٤٠ بالليل، وإن الراجل اللي واقف على الناصية شافه وقرر إنه ميشوفش. الحداشر دقيقة اللي بعد كده هي كل الحكاية.</p>
 <blockquote>الحقيقة الوحيدة إنها مش حقيقية.</blockquote>
 <p>استمع للحلقة كاملة على القناة، وشوف الصور اللي اتصورت في نفس الليلة.</p>
+<div class="video-embed" style="position:relative;cursor:pointer">
+<img src="haqiqa/thumb.jpg" alt="الحلقة الأولى" style="display:block;width:100%"/>
+<span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+<span style="width:74px;height:74px;border-radius:50%;background:rgba(10,10,12,.72);border:1px solid rgba(201,162,39,.75);display:flex;align-items:center;justify-content:center;color:#C9A227;font-size:26px">▶</span>
+</span>
+</div>
 </div>
 </article></div>
 <footer class="jacket-foot"><p class="disc">كل الحكايات على المدونة خيالية بالكامل — أسماء وأحداث من نسج الخيال، ومكتوبة للتسلية فقط.</p>
